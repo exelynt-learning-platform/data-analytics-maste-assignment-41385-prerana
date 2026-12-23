@@ -56,3 +56,45 @@ Example:
     <button type="submit">Submit</button>
 </form>
 ```
+
+## 6. Semantic HTML Elements
+
+Semantic HTML elements clearly describe their meaning to browsers and developers.
+
+Common semantic elements:
+
+- `<header>`: Defines the header section of a webpage.
+- `<nav>`: Defines navigation links.
+- `<main>`: Defines the main content.
+- `<section>`: Groups related content.
+- `<article>`: Defines independent content.
+- `<footer>`: Defines the footer section.
+
+Example:
+
+```html
+<header>
+    <h1>My Website</h1>
+</header>
+
+<nav>
+    <a href="home.html">Home</a>
+</nav>
+
+<main>
+    <section>
+        <h2>About Us</h2>
+        <p>Welcome to our website.</p>
+    </section>
+</main>
+
+<footer>
+    <p>Copyright 2026</p>
+</footer>
+```
+
+Benefits of Semantic HTML:
+
+1. Makes code easier to understand.
+2. Improves accessibility.
+3. Helps search engines understand webpage content.
